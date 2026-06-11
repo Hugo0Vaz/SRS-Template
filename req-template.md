@@ -1,45 +1,45 @@
 ---
-# These are optional metadata elements. Feel free to remove any of them.
+# Estes são elementos de metadados opcionais. Sinta-se à vontade para remover qualquer um deles.
 status: "{draft | proposed | deferred | planned | in-progress | blocked | passed | failed | waived}"
-date: {YYYY-MM-DD when the requirement was last updated}
+date: {YYYY-MM-DD quando o requisito foi atualizado pela última vez}
 ---
 
-# <!-- short title, representative of the requirement -->
+# <!-- título curto, representativo do requisito -->
 
-## Statement
-➥ Write a single, testable requirement statement that specifies observable behavior or conditions. Use clear and active language focused on "what" the system must do, not "how" it will be implemented.
+## Declaração
+➥ Escreva uma declaração de requisito única e testável que especifique comportamento ou condições observáveis. Use linguagem clara e ativa focada no "o quê" o sistema deve fazer, não no "como" será implementado.
 
-The system shall...
+O sistema deve...
 
-💡 Tips:
-- Use normative language (e.g., "shall") for mandatory requirements and avoid vague qualifiers like "reasonable" or "suitable."
+💡 Dicas:
+- Use linguagem normativa (ex.: "deve") para requisitos obrigatórios e evite qualificadores vagos como "razoável" ou "adequado."
 
-## Rationale
-💬 _Why the requirement exists — its value, intent, and the problem it addresses._
+## Justificativa
+💬 _Por que o requisito existe — seu valor, intenção e o problema que ele resolve._
 
-➥ Tie the requirement to business objectives, user needs, compliance obligations, or risk mitigation. Indicate key stakeholders and consequences of not meeting the requirement.
+➥ Vincule o requisito a objetivos de negócio, necessidades do usuário, obrigações de conformidade ou mitigação de riscos. Indique as principais partes interessadas e as consequências de não atender ao requisito.
 
-💡 Tips:
-- Keep the rationale concise (one to three sentences) and avoid repeating the statement.
-- Mention any assumptions/dependencies that affect the requirement’s necessity.
+💡 Dicas:
+- Mantenha a justificativa concisa (uma a três frases) e evite repetir a declaração.
+- Mencione quaisquer premissas/dependências que afetem a necessidade do requisito.
 
-## Acceptance Criteria
-➥ List verifiable criteria that constitute success for the requirement. Specify observable outputs, numeric thresholds, timing constraints, and pass/fail conditions. Use bullet points or a short table for clarity, and reference specific test cases or data when available.
+## Critérios de Aceitação
+➥ Liste critérios verificáveis que constituem sucesso para o requisito. Especifique saídas observáveis, limites numéricos, restrições de tempo e condições de aprovação/reprovação. Use marcadores ou uma tabela curta para clareza e referencie casos de teste ou dados específicos quando disponíveis.
 
-💡 Tips:
-- Make each criterion independently verifiable and unambiguous; prefer criteria that can checked with a yes/no result.
-- Use precise units, tolerances, and sample sizes for non-functional attributes (e.g., latency, throughput, accuracy).
+💡 Dicas:
+- Torne cada critério independentemente verificável e não ambíguo; prefira critérios que possam ser verificados com resultado sim/não.
+- Use unidades precisas, tolerâncias e tamanhos de amostra para atributos não funcionais (ex.: latência, vazão, acurácia).
 
-## Verification Method
-Test | Analysis | Inspection | Demonstration | Other
+## Método de Verificação
+Teste | Análise | Inspeção | Demonstração | Outro
 
-➥ Briefly describe the verification approach. For Tests, reference test procedure IDs or suites; for Analysis, state models and assumptions; for Inspection or Demonstration, describe artifacts or scenarios to be examined.
+➥ Descreva brevemente a abordagem de verificação. Para Testes, referencie IDs de procedimentos de teste ou suítes; para Análise, declare modelos e premissas; para Inspeção ou Demonstração, descreva artefatos ou cenários a serem examinados.
 
-💡 Tips:
-- If multiple methods apply, indicate primary and secondary methods and their triggers.
+💡 Dicas:
+- Se múltiplos métodos se aplicarem, indique métodos primário e secundário e seus gatilhos.
 
-## More Information
-➥ Provide supporting context, links, and references that help implementers and verifiers understand the requirement.
+## Mais Informações
+➥ Forneça contexto de apoio, links e referências que ajudem implementadores e verificadores a entender o requisito.
 
-💡 Tips:
-- Note any open issues, assumptions, or pending decisions that could affect the requirement.
+💡 Dicas:
+- Anote quaisquer questões em aberto, premissas ou decisões pendentes que possam afetar o requisito.

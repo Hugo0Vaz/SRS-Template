@@ -1,104 +1,104 @@
-# Markdown Software Requirements Specification (MSRS)
+# Especificação de Requisitos de Software em Markdown (MSRS)
 
-A modern, practical markdown **Software Requirements Specification (SRS)** template aligned with **IEEE 830** and **ISO/IEC/IEEE 29148:2011/2017**. It emphasizes verifiable requirements, traceability, quality attributes, and clear separation of “what” (requirements) from “how” (design)—leaving that to complementary artifacts such as [Markdown Software Design Description (MSDD)](https://github.com/jam01/SDD-Template).
+Um template moderno e prático de **Especificação de Requisitos de Software (SRS)** em markdown, alinhado com a **IEEE 830** e a **ISO/IEC/IEEE 29148:2011/2017**. Enfatiza requisitos verificáveis, rastreabilidade, atributos de qualidade e separação clara entre "o quê" (requisitos) e "como" (design)—deixando este último para artefatos complementares como o [Markdown Software Design Description (MSDD)](https://github.com/jam01/SDD-Template).
 
-This SRS template **builds on formal standards**, with the non-functional requirement organization and language based on van Lamsweerde’s Requirements Engineering taxonomy of non-functional requirements, and **incorporates modern software component requirements**—continuous delivery, observability, and AI/ML.
+Este template de SRS **baseia-se em padrões formais**, com a organização e linguagem dos requisitos não funcionais fundamentadas na taxonomia de requisitos não funcionais de van Lamsweerde (Requirements Engineering), e **incorpora requisitos modernos de componentes de software**—entrega contínua, observabilidade e IA/ML.
 
-Designed to be:
-- Readable, developer‑friendly, and AI‑interpretable
-- Comprehensive with intuitive structuring—focused on essential project needs, with clear section goals, sensible defaults, and extensibility points so sections can be filled, skipped, or removed
+Projetado para ser:
+- Legível, amigável para desenvolvedores e interpretável por IA
+- Abrangente com estruturação intuitiva—focado nas necessidades essenciais do projeto, com objetivos de seção claros, padrões sensatos e pontos de extensibilidade para que as seções possam ser preenchidas, ignoradas ou removidas
 
-## Highlights
+## Destaques
 
-- **Standards-aligned:** IEEE 830, ISO/IEC/IEEE 29148
-- **Comprehensive structure** with clear, testable requirement patterns
-- Dedicated sections for Quality of Service, Compliance, and AI/ML
-- **Built-in guidance, tips, and checklists** for each section
-- **Traceability-ready** requirement ID schema and verification matrix
-- Suitable for regulated and enterprise contexts
+- **Alinhado com padrões:** IEEE 830, ISO/IEC/IEEE 29148
+- **Estrutura abrangente** com padrões de requisitos claros e testáveis
+- Seções dedicadas para Qualidade de Serviço, Conformidade e IA/ML
+- **Orientações, dicas e checklists integrados** para cada seção
+- **Pronto para rastreabilidade** com esquema de IDs de requisitos e matriz de verificação
+- Adequado para contextos regulados e corporativos
 
-## Who Should Use This
+## Quem Deve Usar
 
-- **Product managers and business analysts** defining scope and outcomes
-- **Architects and engineers** designing solutions from stable requirements
-- **QA and SRE teams** planning verification and SLAs/SLOs
-- **Security, compliance, and data governance teams**
+- **Gerentes de produto e analistas de negócio** definindo escopo e resultados
+- **Arquitetos e engenheiros** projetando soluções a partir de requisitos estáveis
+- **Equipes de QA e SRE** planejando verificação e SLAs/SLOs
+- **Equipes de segurança, conformidade e governança de dados**
 
-## Quick Start
+## Início Rápido
 
-1. Copy the template file into your repository (e.g., `docs/srs.md`).
-2. Fill metadata (version, author, organization, date).
-3. Complete Section 1 to establish context, glossary, references, and conventions.
-4. Draft Section 2 with product context and constraints before writing detailed requirements.
-5. Capture testable requirements in Section 3 with unique IDs and acceptance criteria.
-6. Define verification in Section 4 and maintain the traceability matrix.
-7. Keep revision history updated and align with your VCS releases.
+1. Copie o arquivo de template para o seu repositório (ex.: `docs/srs.md`).
+2. Preencha os metadados (versão, autor, organização, data).
+3. Complete a Seção 1 para estabelecer contexto, glossário, referências e convenções.
+4. Elabore a Seção 2 com o contexto e restrições do produto antes de escrever requisitos detalhados.
+5. Capture requisitos testáveis na Seção 3 com IDs únicos e critérios de aceitação.
+6. Defina a verificação na Seção 4 e mantenha a matriz de rastreabilidade.
+7. Mantenha o histórico de revisões atualizado e alinhado com os releases do seu VCS.
 
-## Template Structure (Overview)
+## Estrutura do Template (Visão Geral)
 
-1. Introduction: Purpose, scope, glossary, references, and document conventions
-2. Product Overview: Context, functions, constraints, users, assumptions, allocation
-3. Requirements:
-    - External Interfaces (UI, hardware, software)
-    - Functional Requirements (externally observable behaviors)
-    - Quality of Service (performance, security, reliability, availability, observability)
-    - Compliance (regulatory/contractual obligations)
-    - Design & Implementation constraints (installation, build/delivery, distribution, maintainability, reusability, portability, cost, deadlines, POCs, change management)
-    - AI/ML (model specs, data management, guardrails, ethics, human-in-the-loop, lifecycle)
-4. Verification: Methods, environments, artifacts, and traceability
-5. Appendixes: Supporting, non-normative materials
+1. Introdução: Propósito, escopo, glossário, referências e convenções do documento
+2. Visão Geral do Produto: Contexto, funções, restrições, usuários, premissas, alocação
+3. Requisitos:
+    - Interfaces Externas (IU, hardware, software)
+    - Requisitos Funcionais (comportamentos externamente observáveis)
+    - Qualidade de Serviço (desempenho, segurança, confiabilidade, disponibilidade, observabilidade)
+    - Conformidade (obrigações regulatórias/contratuais)
+    - Restrições de Design e Implementação (instalação, build/entrega, distribuição, manutenibilidade, reusabilidade, portabilidade, custo, prazos, POCs, gestão de mudanças)
+    - IA/ML (especificações de modelo, gestão de dados, guardrails, ética, human-in-the-loop, ciclo de vida)
+4. Verificação: Métodos, ambientes, artefatos e rastreabilidade
+5. Apêndices: Materiais de apoio não normativos
 
-## Workflows
+## Fluxos de Trabalho
 
-* [srs-template.md](srs-template.md) — Guided SRS with explanations and tips.
-* [srs-template-bare.md](srs-template-bare.md) — Minimal SRS scaffold.
-* [req-template.md](req-template.md) — Guided requirement template with prompts and tips for non-monolithic SRS.
-* [req-template-bare.md](req-template-bare.md) — Minimal requirement template for non-monolithic SRS.
+* [srs-template.md](srs-template.md) — SRS guiado com explicações e dicas.
+* [srs-template-bare.md](srs-template-bare.md) — Estrutura SRS mínima.
+* [req-template.md](req-template.md) — Template de requisito guiado com orientações e dicas para SRS não monolítico.
+* [req-template-bare.md](req-template-bare.md) — Template de requisito mínimo para SRS não monolítico.
 
-#### One-shot document
+#### Documento único (one-shot)
 
-  * Fill `srs-template.md`.
-  * Export to PDF/HTML (e.g., pandoc) and share.
+  * Preencha `srs-template.md`.
+  * Exporte para PDF/HTML (ex.: pandoc) e compartilhe.
 
-#### Long-lived SRS in VCS
-  * Keep `srs-template.md` as `docs/srs.md`.
-  * Incrementally add/modify requirements.
-  * Export on releases for stakeholders. 
-  * Treat `docs/srs.md` as the source of truth.
-  * Keep templates available in-repo to standardize language and structure.
-  * Provide the guided SRS and requirement templates to an LLM as context.
+#### SRS de longa duração no VCS
+  * Mantenha `srs-template.md` como `docs/srs.md`.
+  * Adicione/modifique requisitos incrementalmente.
+  * Exporte nos releases para as partes interessadas.
+  * Trate `docs/srs.md` como a fonte da verdade.
+  * Mantenha os templates disponíveis no repositório para padronizar linguagem e estrutura.
+  * Forneça os templates guiados de SRS e requisitos como contexto para um LLM.
 
-#### Breakout files (MADR-inspired)
+#### Arquivos separados (inspirado no MADR)
 
-  * Maintain an SRS plus separate requirement files under `docs/requirements/`.
-  * Use `req-template.md` or `req-template-bare.md` for each requirement (one file per REQ). 
-  * Link each requirement from the SRS (Section 3 index). 
-  * Track verification links in SRS Section 4. 
+  * Mantenha um SRS mais arquivos de requisitos separados em `docs/requirements/`.
+  * Use `req-template.md` ou `req-template-bare.md` para cada requisito (um arquivo por REQ).
+  * Vincule cada requisito ao SRS (índice da Seção 3).
+  * Acompanhe os vínculos de verificação na Seção 4 do SRS.
 
-#### Requirements-only (MADR-style)
+#### Somente requisitos (estilo MADR)
 
-  * Manage `docs/requirements/*.md` without a monolithic SRS.
-  * Generate a simple index or roll-up SRS as needed.
+  * Gerencie `docs/requirements/*.md` sem um SRS monolítico.
+  * Gere um índice simples ou SRS consolidado conforme necessário.
 
-## On Requirements Engineering
+## Sobre Engenharia de Requisitos
 
-#### Overlaps Between Functional and Non-Functional Requirements
+#### Sobreposições Entre Requisitos Funcionais e Não Funcionais
 
-In practice, the line between functional and non-functional requirements is rarely clear-cut. Many requirements naturally span both domains. For example, a safety injection signal in a nuclear power system is both functional—it defines when the signal must activate—and non-functional, as it enforces a safety constraint. The same applies to features like call screening or firewall management, which provide specific functionality while also ensuring privacy and security. Categories often overlap; an availability requirement, for instance, contributes to both system reliability and security.
+Na prática, a linha entre requisitos funcionais e não funcionais raramente é nítida. Muitos requisitos naturalmente abrangem ambos os domínios. Por exemplo, um sinal de injeção de segurança em um sistema de usina nuclear é tanto funcional—define quando o sinal deve ser ativado—quanto não funcional, pois impõe uma restrição de segurança. O mesmo se aplica a funcionalidades como triagem de chamadas ou gestão de firewall, que fornecem funcionalidades específicas ao mesmo tempo que garantem privacidade e segurança. Categorias frequentemente se sobrepõem; um requisito de disponibilidade, por exemplo, contribui tanto para a confiabilidade quanto para a segurança do sistema.
 
-#### Why Requirement Taxonomies Still Matter
+#### Por Que as Taxonomias de Requisitos Ainda Importam
 
-Even with these overlaps, maintaining a taxonomy of requirements adds structure and clarity to the requirements engineering (RE) process. Categorization helps teams articulate not only what a system must do, but also how well and under what constraints it must operate. Functional requirements typically describe concrete system behaviors, while non-functional ones define qualities that cut across features—like usability, performance, or confidentiality. This distinction also supports systematic analysis: it makes it easier to spot missing requirements (e.g., is there any explainability requirement on X?), detect potential conflicts (e.g., between usability and security), and prioritize trade-offs during design and validation.
+Mesmo com essas sobreposições, manter uma taxonomia de requisitos adiciona estrutura e clareza ao processo de engenharia de requisitos (RE). A categorização ajuda as equipes a articular não apenas o que um sistema deve fazer, mas também quão bem e sob quais restrições ele deve operar. Requisitos funcionais tipicamente descrevem comportamentos concretos do sistema, enquanto os não funcionais definem qualidades que atravessam as funcionalidades—como usabilidade, desempenho ou confidencialidade. Essa distinção também apoia análises sistemáticas: facilita identificar requisitos ausentes (ex.: existe algum requisito de explicabilidade sobre X?), detectar potenciais conflitos (ex.: entre usabilidade e segurança) e priorizar trade-offs durante o design e a validação.
 
-For developers, QA engineers, and architects, a requirements taxonomy acts as a mental model for navigating complexity. It provides a shared vocabulary for reasoning about behavior, quality, and constraints throughout the software lifecycle—guiding not just how systems are built, but how they are tested, evaluated, and evolved.
+Para desenvolvedores, engenheiros de QA e arquitetos, uma taxonomia de requisitos atua como um modelo mental para navegar pela complexidade. Ela fornece um vocabulário compartilhado para raciocinar sobre comportamento, qualidade e restrições ao longo do ciclo de vida do software—orientando não apenas como os sistemas são construídos, mas como são testados, avaliados e evoluídos.
 
-## Related Projects
+## Projetos Relacionados
 
 * [Markdown Software Design Description (MSDD)](https://github.com/jam01/SDD-Template)
 * [Markdown Architecture Decision Records (MADR)](https://adr.github.io/madr/)
 
-## License
+## Licença
 
-This template is dedicated to the public domain under the [Creative Commons Zero v1.0 Universal (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/) license.
+Este template é dedicado ao domínio público sob a licença [Creative Commons Zero v1.0 Universal (CC0 1.0)](https://creativecommons.org/publicdomain/zero/1.0/).
 
-You can copy, modify, distribute, and use the work, even for commercial purposes, without asking for permission.
+Você pode copiar, modificar, distribuir e usar o trabalho, mesmo para fins comerciais, sem necessidade de permissão.

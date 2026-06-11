@@ -1,186 +1,186 @@
-# Software Requirements Specification
-## For {{project name}}
+# Especificação de Requisitos de Software
+## Para {{project name}}
 
-Version 0.1  
-Prepared by {{author}}  
+Versão 0.1  
+Preparado por {{author}}  
 {{organization}}  
 {{date_modified}}
 
-## Table of Contents
+## Sumário
 <!-- TOC -->
-* [1. Introduction](#1-introduction)
-    * [1.1 Document Purpose](#11-document-purpose)
-    * [1.2 Product Scope](#12-product-scope)
-    * [1.3 Definitions, Acronyms, and Abbreviations](#13-definitions-acronyms-and-abbreviations)
-    * [1.4 References](#14-references)
-    * [1.5 Document Overview](#15-document-overview)
-* [2. Product Overview](#2-product-overview)
-    * [2.1 Product Perspective](#21-product-perspective)
-    * [2.2 Product Functions](#22-product-functions)
-    * [2.3 Product Constraints](#23-product-constraints)
-    * [2.4 User Characteristics](#24-user-characteristics)
-    * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
-    * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
-* [3. Requirements](#3-requirements)
-    * [3.1 External Interfaces](#31-external-interfaces)
-    * [3.2 Functional](#32-functional)
-    * [3.3 Quality of Service](#33-quality-of-service)
-    * [3.4 Compliance](#34-compliance)
-    * [3.5 Design and Implementation](#35-design-and-implementation)
-    * [3.6 AI/ML](#36-aiml)
-* [4. Verification](#4-verification)
-* [5. Appendixes](#5-appendixes)
+* [1. Introdução](#1-introdução)
+    * [1.1 Propósito do Documento](#11-propósito-do-documento)
+    * [1.2 Escopo do Produto](#12-escopo-do-produto)
+    * [1.3 Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
+    * [1.4 Referências](#14-referências)
+    * [1.5 Visão Geral do Documento](#15-visão-geral-do-documento)
+* [2. Visão Geral do Produto](#2-visão-geral-do-produto)
+    * [2.1 Perspectiva do Produto](#21-perspectiva-do-produto)
+    * [2.2 Funções do Produto](#22-funções-do-produto)
+    * [2.3 Restrições do Produto](#23-restrições-do-produto)
+    * [2.4 Características dos Usuários](#24-características-dos-usuários)
+    * [2.5 Premissas e Dependências](#25-premissas-e-dependências)
+    * [2.6 Alocação de Requisitos](#26-alocação-de-requisitos)
+* [3. Requisitos](#3-requisitos)
+    * [3.1 Interfaces Externas](#31-interfaces-externas)
+    * [3.2 Funcionais](#32-funcionais)
+    * [3.3 Qualidade de Serviço](#33-qualidade-de-serviço)
+    * [3.4 Conformidade](#34-conformidade)
+    * [3.5 Design e Implementação](#35-design-e-implementação)
+    * [3.6 IA/ML](#36-iaml)
+* [4. Verificação](#4-verificação)
+* [5. Apêndices](#5-apêndices)
 <!-- TOC -->
 
-## Revision History
+## Histórico de Revisões
 
-| Name | Date | Reason For Changes | Version |
-|------|------|--------------------|---------|
-|      |      |                    |         |
-|      |      |                    |         |
+| Nome | Data | Motivo das Alterações | Versão |
+|------|------|-----------------------|--------|
+|      |      |                       |        |
+|      |      |                       |        |
 
-## 1. Introduction
-<!-- overview of the SRS: purpose, scope, audience, and organization of the document; avoid detailed requirements -->
+## 1. Introdução
+<!-- visão geral da SRS: propósito, escopo, público e organização do documento; evite requisitos detalhados -->
 
-### 1.1 Document Purpose
-<!-- why this SRS exists, its intended audiences, and how they'll use it; keep to 2–4 sentences and avoid implementation detail -->
+### 1.1 Propósito do Documento
+<!-- por que esta SRS existe, seus públicos-alvo e como eles a usarão; limite-se a 2–4 frases e evite detalhes de implementação -->
 
-### 1.2 Product Scope
-<!-- the product (name/version), its primary purpose, key capabilities, and boundaries. keep brief and focus on the "what" and "why", not the "how" -->
+### 1.2 Escopo do Produto
+<!-- o produto (nome/versão), seu propósito principal, capacidades-chave e limites. seja breve e foque no "o quê" e "porquê", não no "como" -->
 
-### 1.3 Definitions, Acronyms, and Abbreviations
-<!-- glossary of domain terms, acronyms, and abbreviations; keep entries alphabetized -->
+### 1.3 Definições, Acrônimos e Abreviações
+<!-- glossário de termos do domínio, acrônimos e abreviações; mantenha as entradas em ordem alfabética -->
 
-| Term | Definition |
-|------|------------|
-|      |            |
-|      |            |
+| Termo | Definição |
+|-------|-----------|
+|       |           |
+|       |           |
 
-### 1.4 References
-<!-- normative and informative external sources; include title, owner, version, date, location/URL, and whether it is normative or informative -->
+### 1.4 Referências
+<!-- fontes externas normativas e informativas; inclua título, proprietário, versão, data, local/URL e se é normativa ou informativa -->
 
-### 1.5 Document Overview
-<!-- document structure and conventions -->
+### 1.5 Visão Geral do Documento
+<!-- estrutura do documento e convenções -->
 
-## 2. Product Overview
-<!-- background and context that shape the product's requirements -->
+## 2. Visão Geral do Produto
+<!-- contexto e antecedentes que moldam os requisitos do produto -->
 
-### 2.1 Product Perspective
-<!-- context of the system: a new product, a replacement, or part of a family; note relationships to other systems -->
+### 2.1 Perspectiva do Produto
+<!-- contexto do sistema: um novo produto, uma substituição ou parte de uma família; observe relacionamentos com outros sistemas -->
 
-### 2.2 Product Functions
-<!-- major functional areas or features the product provides in 5–10 concise bullets -->
+### 2.2 Funções do Produto
+<!-- principais áreas funcionais ou funcionalidades que o produto oferece em 5–10 tópicos concisos -->
 
-### 2.3 Product Constraints
-<!-- design and implementation constraints that affect the solution -->
+### 2.3 Restrições do Produto
+<!-- restrições de design e implementação que afetam a solução -->
 
-### 2.4 User Characteristics
-<!-- classes, roles, expertise, access levels, frequency of use, and accessibility or localization needs -->
+### 2.4 Características dos Usuários
+<!-- classes, papéis, expertise, níveis de acesso, frequência de uso e necessidades de acessibilidade ou localização -->
 
-### 2.5 Assumptions and Dependencies
-<!-- assumptions about environment, third-party services, usage patterns, and other external factors; note potential impact/risk. -->
+### 2.5 Premissas e Dependências
+<!-- premissas sobre ambiente, serviços de terceiros, padrões de uso e outros fatores externos; observe o potencial impacto/risco. -->
 
-### 2.6 Apportioning of Requirements
-<!-- map major requirements to subsystems, services, or releases/iterations -->
+### 2.6 Alocação de Requisitos
+<!-- mapeie os principais requisitos para subsistemas, serviços ou releases/iterações -->
 
-## 3. Requirements
-<!-- identifiable, verifiable, testable requirements; avoid implementation details -->
+## 3. Requisitos
+<!-- requisitos identificáveis, verificáveis e testáveis; evite detalhes de implementação -->
 
-### 3.1 External Interfaces
-<!-- inputs/outputs (formats, protocols, timing, etc); reference interface schemas where available. -->
+### 3.1 Interfaces Externas
+<!-- entradas/saídas (formatos, protocolos, temporização, etc.); referencie esquemas de interface quando disponíveis. -->
 
-#### 3.1.1 User Interfaces
-<!-- user interactions (UI elements, dialogs, flows); reference design/style guides -->
+#### 3.1.1 Interfaces de Usuário
+<!-- interações do usuário (elementos de IU, diálogos, fluxos); referencie guias de design/estilo -->
 
-#### 3.1.2 Hardware Interfaces
-<!-- interactions with physical devices (types, signals, etc) -->
+#### 3.1.2 Interfaces de Hardware
+<!-- interações com dispositivos físicos (tipos, sinais, etc.) -->
 
-#### 3.1.3 Software Interfaces
-<!-- integrations with other systems (APIs, contracts, owner, etc) -->
+#### 3.1.3 Interfaces de Software
+<!-- integrações com outros sistemas (APIs, contratos, proprietário, etc.) -->
 
-### 3.2 Functions
-<!-- externally observable behaviors organized by feature/use case -->
+### 3.2 Funcionais
+<!-- comportamentos externamente observáveis organizados por funcionalidade/caso de uso -->
 
-### 3.3 Quality of Service
-<!-- measurable non-functional attributes section -->
+### 3.3 Qualidade de Serviço
+<!-- seção de atributos não funcionais mensuráveis -->
 
-#### 3.3.1 Performance
-<!-- time (latency, throughput, etc.) and space (memory, storage, bandwidth, etc.) -->
+#### 3.3.1 Desempenho
+<!-- tempo (latência, vazão, etc.) e espaço (memória, armazenamento, largura de banda, etc.) -->
 
-#### 3.3.2 Security
-<!-- protection of data, identities, and operations (transit/rest, auth, encryption, etc); safety, confidentiality, privacy, integrity, and availability -->
+#### 3.3.2 Segurança
+<!-- proteção de dados, identidades e operações (em trânsito/repouso, autenticação, criptografia, etc.); segurança física, confidencialidade, privacidade, integridade e disponibilidade -->
 
-#### 3.3.3 Reliability
-<!-- ability to consistently perform as specified (MTBF, redundancy/failover, caches, etc) -->
+#### 3.3.3 Confiabilidade
+<!-- capacidade de executar consistentemente conforme especificado (MTBF, redundância/failover, caches, etc.) -->
 
-#### 3.3.4 Availability
-<!-- readiness to deliver service (target SLAs, maintenance windows, recovery/restore, etc) -->
+#### 3.3.4 Disponibilidade
+<!-- prontidão para entregar serviço (SLAs alvo, janelas de manutenção, recuperação/restauração, etc.) -->
 
-#### 3.3.5 Observability
-<!--  logs, metrics, traces, alerting and dashboards -->
+#### 3.3.5 Observabilidade
+<!-- logs, métricas, traces, alertas e dashboards -->
 
-### 3.4 Compliance
-<!-- laws, standards, contracts, or policies; cite the authority and verifiable criteria. -->
+### 3.4 Conformidade
+<!-- leis, normas, contratos ou políticas; cite a autoridade e os critérios verificáveis. -->
 
-### 3.5 Design and Implementation
-<!-- constraints and mandates on design, deployment, and maintenance section -->
+### 3.5 Design e Implementação
+<!-- seção de restrições e exigências sobre design, implantação e manutenção -->
 
-#### 3.5.1 Installation
-<!-- ensure software runs smoothly in its target environments (supported platforms, prerequisites, configuration, etc) -->
+#### 3.5.1 Instalação
+<!-- garantir que o software funcione corretamente em seus ambientes-alvo (plataformas suportadas, pré-requisitos, configuração, etc.) -->
 
-#### 3.5.2 Build and Delivery
-<!-- controls for building and delivering (dependency management, automation, integrity/traceability, etc) -->
+#### 3.5.2 Build e Entrega
+<!-- controles para construção e entrega (gestão de dependências, automação, integridade/rastreabilidade, etc.) -->
 
-#### 3.5.3 Distribution
-<!-- distributed deployments, data, and devices (topologies, replication/placement, etc) -->
+#### 3.5.3 Distribuição
+<!-- implantações distribuídas, dados e dispositivos (topologias, replicação/posicionamento, etc.) -->
 
-#### 3.5.4 Maintainability
-<!-- measurable attributes that make the software easier to modify, fix, and evolve (modularity, standards, documentation, observability, etc) -->
+#### 3.5.4 Manutenibilidade
+<!-- atributos mensuráveis que tornam o software mais fácil de modificar, corrigir e evoluir (modularidade, padrões, documentação, observabilidade, etc.) -->
 
-#### 3.5.5 Reusability
-<!-- components intended for reuse -->
+#### 3.5.5 Reusabilidade
+<!-- componentes destinados à reutilização -->
 
-#### 3.5.6 Portability
-<!-- ability to run on multiple environments (supported OSs/runtimes, cloud providers, etc) -->
+#### 3.5.6 Portabilidade
+<!-- capacidade de executar em múltiplos ambientes (SOs/runtimes suportados, provedores de nuvem, etc.) -->
 
-#### 3.5.7 Cost
-<!-- targets/budgets that influence design or implementation (cloud spend, per-transaction, licensing, etc) -->
+#### 3.5.7 Custo
+<!-- metas/orçamentos que influenciam design ou implementação (gastos com nuvem, por transação, licenciamento, etc.) -->
 
-#### 3.5.8 Deadline
-<!-- milestones, delivery dates, and readiness criteria -->
+#### 3.5.8 Prazo
+<!-- marcos, datas de entrega e critérios de prontidão -->
 
-#### 3.5.9 Proof of Concept
-<!-- objectives, scope, timebox, and success criteria for any POC -->
+#### 3.5.9 Prova de Conceito
+<!-- objetivos, escopo, timebox e critérios de sucesso para qualquer POC -->
 
-#### 3.5.10 Change Management
-<!-- how changes are introduced and communicated (categories, required artifacts and workflow, etc) -->
+#### 3.5.10 Gestão de Mudanças
+<!-- como as mudanças são introduzidas e comunicadas (categorias, artefatos necessários e fluxo de trabalho, etc.) -->
 
-### 3.6 AI/ML
-<!-- ML-specific requirements section -->
+### 3.6 IA/ML
+<!-- seção de requisitos específicos de ML -->
 
-#### 3.6.1 Model Specification
-<!-- model purpose, inputs/outputs, performance targets, validation data, versioning -->
+#### 3.6.1 Especificação do Modelo
+<!-- propósito do modelo, entradas/saídas, metas de desempenho, dados de validação, versionamento -->
 
-#### 3.6.2 Data Management
-<!-- lifecycle of datasets (origin, labeling, anonymization, etc) -->
+#### 3.6.2 Gestão de Dados
+<!-- ciclo de vida dos conjuntos de dados (origem, rotulagem, anonimização, etc.) -->
 
 #### 3.6.3 Guardrails
-<!-- controls that the system operates within approved boundaries (validation/sanitation, output filtering, action limits, etc) -->
+<!-- controles para que o sistema opere dentro de limites aprovados (validação/sanitização, filtragem de saída, limites de ação, etc.) -->
 
-#### 3.6.4 Ethics
-<!-- fairness, transparency, and accountability metrics/enforcement -->
+#### 3.6.4 Ética
+<!-- métricas/aplicação de equidade, transparência e responsabilidade -->
 
 #### 3.6.5 Human-in-the-Loop
-<!-- human oversight (review points, escalations, feedback, etc) -->
+<!-- supervisão humana (pontos de revisão, escalonamentos, feedback, etc.) -->
 
-#### 3.6.6 Model Lifecycle and Operations
-<!-- deployment, monitoring, retraining, and retiring -->
+#### 3.6.6 Ciclo de Vida e Operações do Modelo
+<!-- implantação, monitoramento, retreinamento e descontinuação -->
 
-## 4. Verification
+## 4. Verificação
 
-| Requirement ID | Verification Method | Test/Artifact Link | Status | Evidence |
-|----------------|---------------------|--------------------|--------|----------|
-|                |                     |                    |        |          |
-|                |                     |                    |        |          |
+| ID do Requisito | Método de Verificação | Link do Teste/Artefato | Status | Evidência |
+|-----------------|-----------------------|------------------------|--------|-----------|
+|                 |                       |                        |        |           |
+|                 |                       |                        |        |           |
 
-## 5. Appendixes
+## 5. Apêndices

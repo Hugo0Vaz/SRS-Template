@@ -1,422 +1,422 @@
-# Software Requirements Specification
-## For {{project name}}
+# Especificação de Requisitos de Software
+## Para {{project name}}
 
-Version 0.1  
-Prepared by {{author}}  
+Versão 0.1  
+Preparado por {{author}}  
 {{organization}}  
 {{date_modified}}
 
-## Table of Contents
+## Sumário
 <!-- TOC -->
-* [1. Introduction](#1-introduction)
-    * [1.1 Document Purpose](#11-document-purpose)
-    * [1.2 Product Scope](#12-product-scope)
-    * [1.3 Definitions, Acronyms, and Abbreviations](#13-definitions-acronyms-and-abbreviations)
-    * [1.4 References](#14-references)
-    * [1.5 Document Overview](#15-document-overview)
-* [2. Product Overview](#2-product-overview)
-    * [2.1 Product Perspective](#21-product-perspective)
-    * [2.2 Product Functions](#22-product-functions)
-    * [2.3 Product Constraints](#23-product-constraints)
-    * [2.4 User Characteristics](#24-user-characteristics)
-    * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
-    * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
-* [3. Requirements](#3-requirements)
-    * [3.1 External Interfaces](#31-external-interfaces)
-    * [3.2 Functional](#32-functional)
-    * [3.3 Quality of Service](#33-quality-of-service)
-    * [3.4 Compliance](#34-compliance)
-    * [3.5 Design and Implementation](#35-design-and-implementation)
-    * [3.6 AI/ML](#36-aiml)
-* [4. Verification](#4-verification)
-* [5. Appendixes](#5-appendixes)
+* [1. Introdução](#1-introdução)
+    * [1.1 Propósito do Documento](#11-propósito-do-documento)
+    * [1.2 Escopo do Produto](#12-escopo-do-produto)
+    * [1.3 Definições, Acrônimos e Abreviações](#13-definições-acrônimos-e-abreviações)
+    * [1.4 Referências](#14-referências)
+    * [1.5 Visão Geral do Documento](#15-visão-geral-do-documento)
+* [2. Visão Geral do Produto](#2-visão-geral-do-produto)
+    * [2.1 Perspectiva do Produto](#21-perspectiva-do-produto)
+    * [2.2 Funções do Produto](#22-funções-do-produto)
+    * [2.3 Restrições do Produto](#23-restrições-do-produto)
+    * [2.4 Características dos Usuários](#24-características-dos-usuários)
+    * [2.5 Premissas e Dependências](#25-premissas-e-dependências)
+    * [2.6 Alocação de Requisitos](#26-alocação-de-requisitos)
+* [3. Requisitos](#3-requisitos)
+    * [3.1 Interfaces Externas](#31-interfaces-externas)
+    * [3.2 Funcionais](#32-funcionais)
+    * [3.3 Qualidade de Serviço](#33-qualidade-de-serviço)
+    * [3.4 Conformidade](#34-conformidade)
+    * [3.5 Design e Implementação](#35-design-e-implementação)
+    * [3.6 IA/ML](#36-iaml)
+* [4. Verificação](#4-verificação)
+* [5. Apêndices](#5-apêndices)
 <!-- TOC -->
 
-## Revision History
+## Histórico de Revisões
 
-| Name | Date | Reason For Changes | Version |
-|------|------|--------------------|---------|
-|      |      |                    |         |
-|      |      |                    |         |
+| Nome | Data | Motivo das Alterações | Versão |
+|------|------|-----------------------|--------|
+|      |      |                       |        |
+|      |      |                       |        |
 
-## 1. Introduction
-💬 _Provides an overview of the document and orients the reader to the system being specified._
+## 1. Introdução
+💬 _Fornece uma visão geral do documento e orienta o leitor sobre o sistema sendo especificado._
 
-➥ Briefly summarize the SRS’s purpose, product scope, intended audience, and how the document is organized. Do not include details here; reference the relevant sections instead.
+➥ Resuma brevemente o propósito da SRS, o escopo do produto, o público-alvo e como o documento está organizado. Não inclua detalhes aqui; referencie as seções relevantes.
 
-### 1.1 Document Purpose
-💬 _Clarifies why this SRS exists, what it contains, and who should use it._
+### 1.1 Propósito do Documento
+💬 _Esclarece por que esta SRS existe, o que ela contém e quem deve usá-la._
 
-➥ State the purpose of the SRS in 2–4 sentences. Name the primary audiences (e.g., product, engineering, QA, security, compliance, operations) and how they use it across the software lifecycle.
+➥ Declare o propósito da SRS em 2–4 frases. Nomeie os públicos principais (ex.: produto, engenharia, QA, segurança, conformidade, operações) e como eles a utilizam ao longo do ciclo de vida do software.
 
-💡 Tips:
-- Emphasize that the SRS defines what the system must do, not how it will do it.
-- Mention related documents (vision/scope, architecture, roadmap, contracts) if relevant.
+💡 Dicas:
+- Enfatize que a SRS define o que o sistema deve fazer, não como ele fará.
+- Mencione documentos relacionados (visão/escopo, arquitetura, roadmap, contratos) se relevante.
 
-### 1.2 Product Scope
-💬 _Defines the software product’s purpose, boundaries, and relationship to business goals._
+### 1.2 Escopo do Produto
+💬 _Define o propósito, os limites e a relação do produto de software com os objetivos de negócio._
 
-➥ Identify the product by name and version/release. In 3–5 sentences, describe its primary purpose, key capabilities, and intended outcomes. Clearly list inclusions and exclusions when this SRS covers part of a larger system. Focus on the “what” and “why.”
+➥ Identifique o produto por nome e versão/release. Em 3–5 frases, descreva seu propósito principal, capacidades-chave e resultados esperados. Liste claramente inclusões e exclusões quando esta SRS cobrir parte de um sistema maior. Foque no "o quê" e no "porquê."
 
-💡 Tips:
-- Connect capabilities to business objectives and reference a separate vision/scope document if relevant.
-- Include a simple diagram if it clarifies boundaries within a larger system.
+💡 Dicas:
+- Conecte as capacidades aos objetivos de negócio e referencie um documento separado de visão/escopo se relevante.
+- Inclua um diagrama simples se ele esclarecer os limites dentro de um sistema maior.
 
-### 1.3 Definitions, Acronyms, and Abbreviations
-➥ Help readers understand specialized terms and notation by providing a glossary of domain terms, acronyms, and abbreviations used in the SRS.
+### 1.3 Definições, Acrônimos e Abreviações
+➥ Ajude os leitores a compreender termos especializados e notações fornecendo um glossário de termos do domínio, acrônimos e abreviações usados na SRS.
 
-💡 Tips:
-- Include terms that impact interpretation of requirements (e.g., “user,” “tenant,” “near real-time”).
-- Keep entries alphabetized and consistent across the document set.
+💡 Dicas:
+- Inclua termos que impactam a interpretação dos requisitos (ex.: "usuário," "tenant," "near real-time").
+- Mantenha as entradas em ordem alfabética e consistentes em todo o conjunto documental.
 
-| Term | Definition                                                                                                                   |
-|------|------------------------------------------------------------------------------------------------------------------------------|
-| API  | Application Programming Interface - A set of definitions and protocols for building and integrating application software     |
-| SRS  | Software Requirements Specification - A document that describes the intended purpose, requirements, and nature of a software |
-| UI   | User Interface - The visual part of computer application through which a user interacts with a software                      |
+| Termo | Definição                                                                                                                          |
+|-------|------------------------------------------------------------------------------------------------------------------------------------|
+| API   | Application Programming Interface — Um conjunto de definições e protocolos para construir e integrar software de aplicação         |
+| SRS   | Software Requirements Specification — Um documento que descreve o propósito, os requisitos e a natureza pretendida de um software  |
+| IU    | Interface de Usuário — A parte visual de uma aplicação de computador através da qual um usuário interage com o software            |
 
-### 1.4 References
-💬 _Lists external sources that are normative or informative for this SRS._
+### 1.4 Referências
+💬 _Lista fontes externas que são normativas ou informativas para esta SRS._
 
-➥ Cite standards, contracts, policies, interface specs, UX style guides, use-case docs, architectural decisions, or a vision/scope document. For each reference, include title, author/owner, version, date, and location/URL. Indicate whether each reference is normative (binding) or informative (guidance).
+➥ Cite padrões, contratos, políticas, especificações de interface, guias de estilo de UX, documentos de casos de uso, decisões arquiteturais ou um documento de visão/escopo. Para cada referência, inclua título, autor/proprietário, versão, data e local/URL. Indique se cada referência é normativa (vinculativa) ou informativa (orientação).
 
-💡 Tips:
-- Prefer stable links or repository paths over volatile URLs.
+💡 Dicas:
+- Prefira links estáveis ou caminhos de repositório a URLs voláteis.
 
-### 1.5 Document Overview
-💬 _Brief guide to the structure of the SRS so readers can quickly find what they need._
+### 1.5 Visão Geral do Documento
+💬 _Guia breve da estrutura da SRS para que os leitores encontrem rapidamente o que precisam._
 
-➥ Summarize what each major section covers (Product Overview, Requirements, Verification, Appendixes), note any document conventions, and mention how updates and revision history are managed.
+➥ Resuma o que cada seção principal cobre (Visão Geral do Produto, Requisitos, Verificação, Apêndices), anote quaisquer convenções do documento e mencione como as atualizações e o histórico de revisões são gerenciados.
 
-💡 Tips:
-- Keep to 3–5 sentences focusing on navigation and conventions.
+💡 Dicas:
+- Limite-se a 3–5 frases focando em navegação e convenções.
 
-## 2. Product Overview
-💬 _Provides background and context influencing the product’s requirements._
+## 2. Visão Geral do Produto
+💬 _Fornece o contexto e os antecedentes que influenciam os requisitos do produto._
 
-### 2.1 Product Perspective
-💬 _Places the product within a larger ecosystem or lineage._
+### 2.1 Perspectiva do Produto
+💬 _Situa o produto dentro de um ecossistema ou linhagem maior._
 
-➥ Describe context and origin of the product, whether this is a new product, replacement, or member of a family. If part of a larger system, briefly explain relationships, external interfaces, and key dependencies. Include details on ownership, service level agreements (SLAs), and support models.
+➥ Descreva o contexto e a origem do produto, seja um novo produto, uma substituição ou membro de uma família. Se parte de um sistema maior, explique brevemente os relacionamentos, interfaces externas e dependências-chave. Inclua detalhes sobre propriedade, acordos de nível de serviço (SLAs) e modelos de suporte.
 
-💡 Tips:
-- Highlight upstream/downstream systems and ownership boundaries.
-- A high-level context diagram may help to orient the reader.
+💡 Dicas:
+- Destaque sistemas upstream/downstream e limites de propriedade.
+- Um diagrama de contexto de alto nível pode ajudar a orientar o leitor.
 
-### 2.2 Product Functions
-💬 _High-level summary of what the product enables users or systems to do._
+### 2.2 Funções do Produto
+💬 _Resumo de alto nível do que o produto permite que usuários ou sistemas façam._
 
-➥ Provide a concise overview of the major functional areas/features. Defer detailed behaviors, data, and edge cases to Section 3.
+➥ Forneça uma visão geral concisa das principais áreas funcionais/funcionalidades. Adie comportamentos detalhados, dados e casos extremos para a Seção 3.
 
-💡 Tips:
-- 5–10 bullets are often sufficient at this level, grouping related functions logically.
-- Include a top-level data flow or use case diagram if helpful.
+💡 Dicas:
+- 5–10 tópicos geralmente são suficientes neste nível, agrupando funções relacionadas logicamente.
+- Inclua um fluxo de dados de alto nível ou diagrama de casos de uso se útil.
 
-### 2.3 Product Constraints
-💬 _Defines contextual limitations or conditions shaping design and implementation._
+### 2.3 Restrições do Produto
+💬 _Define limitações ou condições contextuais que moldam o design e a implementação._
 
-➥ Describe constraints such as mandated interfaces, technology stacks, regulatory obligations, QoS baselines, hardware limitations, AI/ML model families, and organizational policies.
+➥ Descreva restrições como interfaces obrigatórias, stacks de tecnologia, obrigações regulatórias, linhas de base de QoS, limitações de hardware, famílias de modelos de IA/ML e políticas organizacionais.
 
-💡 Tips:
-- State constraints as verifiable "must" statements (e.g., “must use FIPS 140–3 validated crypto modules”).
-- Distinguish external/internal and mandatory/preferred constraints.
-- Avoid design decisions unless truly binding.
+💡 Dicas:
+- Declare as restrições como afirmações "deve" verificáveis (ex.: "deve usar módulos criptográficos validados FIPS 140–3").
+- Distinga restrições externas/internas e obrigatórias/preferenciais.
+- Evite decisões de design a menos que sejam realmente vinculativas.
 
-📝 Note:
-Requirements (Section 3) defines verifiable system obligations—specific behaviors or qualities the system shall exhibit in order to satisfy limits described in this section.
+📝 Nota:
+Requisitos (Seção 3) define obrigações verificáveis do sistema — comportamentos ou qualidades específicas que o sistema deve exibir para satisfazer os limites descritos nesta seção.
 
-### 2.4 User Characteristics
-💬 _Defines the user groups and the attributes that affect requirements._
+### 2.4 Características dos Usuários
+💬 _Define os grupos de usuários e os atributos que afetam os requisitos._
 
-➥ Identify user classes, roles, and personas, noting expertise, access levels, frequency of use, accessibility needs, and goals.
+➥ Identifique classes de usuários, papéis e personas, observando expertise, níveis de acesso, frequência de uso, necessidades de acessibilidade e objetivos.
 
-💡 Tips:
-- Define user classes by behavior, not just titles.
-- Note localization and accessibility considerations that affect UI/UX requirements.
+💡 Dicas:
+- Defina classes de usuários por comportamento, não apenas por títulos.
+- Anote considerações de localização e acessibilidade que afetam os requisitos de IU/UX.
 
-### 2.5 Assumptions and Dependencies
-💬 _External assumed factors or conditions, as opposed to known facts, that the project relies on._
+### 2.5 Premissas e Dependências
+💬 _Fatores ou condições externas assumidas, em oposição a fatos conhecidos, das quais o projeto depende._
 
-➥ List assumptions about environment, hardware, usage patterns, third-party components/services, and organizational support. List dependencies on external systems, libraries, or teams. For each, indicate potential impact if proven false.
+➥ Liste premissas sobre ambiente, hardware, padrões de uso, componentes/serviços de terceiros e suporte organizacional. Liste dependências de sistemas externos, bibliotecas ou equipes. Para cada uma, indique o impacto potencial se for comprovadamente falsa.
 
-💡 Tips:
-- Link assumptions to risk register with owner and mitigation when available.
+💡 Dicas:
+- Vincule premissas ao registro de riscos com responsável e mitigação quando disponível.
 
-### 2.6 Apportioning of Requirements
-💬 _Allocation of requirements across components or increments._
+### 2.6 Alocação de Requisitos
+💬 _Alocação de requisitos entre componentes ou incrementos._
 
-➥ Map major requirements to subsystems, services, or releases/iterations. Use a cross-reference table to show allocation and to clearly identify deferred requirements.
+➥ Mapeie os principais requisitos para subsistemas, serviços ou releases/iterações. Use uma tabela de referência cruzada para mostrar a alocação e identificar claramente os requisitos adiados.
 
-💡 Tips:
-- Note unknown allocations explicitly and track as follow-ups.
+💡 Dicas:
+- Anote alocações desconhecidas explicitamente e acompanhe como follow-ups.
 
-## 3. Requirements
-💬 _This section specifies **verifiable** requirements of the software product to enable design and testing._
+## 3. Requisitos
+💬 _Esta seção especifica requisitos **verificáveis** do produto de software para possibilitar design e testes._
 
-➥ State requirements to a level of detail sufficient for design and verification. Use unique identifiers, consistent keywords (shall/should/may), and clear conditions. Describe inputs, processing in response, and outputs where applicable. Reference the relevant 2.3 Product Constraints that the requirement addresses.
+➥ Declare os requisitos com um nível de detalhe suficiente para design e verificação. Use identificadores únicos, palavras-chave consistentes (deve/deveria/pode) e condições claras. Descreva entradas, processamento em resposta e saídas quando aplicável. Referencie a restrição relevante em 2.3 Restrições do Produto que o requisito aborda.
 
-📃 Template (applies to **all** requirements):
+📃 Template (aplica-se a **todos** os requisitos):
 ```markdown
 - ID: REQ-FUNC-001
-- Title: Short title, representative of the requirement...
-- Statement: The system shall...
-- Rationale: ...
-- Acceptance Criteria: ...
-- Verification Method: Test | Analysis | Inspection | Demonstration | Other
-- More Information: Additional context. Links to related artifacts.
+- Título: Título curto, representativo do requisito...
+- Declaração: O sistema deve...
+- Justificativa: ...
+- Critérios de Aceitação: ...
+- Método de Verificação: Teste | Análise | Inspeção | Demonstração | Outro
+- Mais Informações: Contexto adicional. Links para artefatos relacionados.
 ```
 
-Requirement ID schema and traceability:
-- ID format: REQ-[AREA]-[NNN]-[VER] (optional -[VER] if versioned), where AREA ∈ {FUNC, INT, PERF, SEC, REL, AVAIL, OBS, COMP, INST, BUILD, DIST, MAINT, REUSE, PORT, COST, DEAD, POC, CM, ML}.
-- Uniqueness: IDs must be unique and immutable; changes increment -[VER] and are recorded in Revision History.
-- Traceability: Each test artifact may reference the requirement ID.
+Esquema de ID de requisito e rastreabilidade:
+- Formato do ID: REQ-[AREA]-[NNN]-[VER] (opcional -[VER] se versionado), onde AREA ∈ {FUNC, INT, PERF, SEC, REL, AVAIL, OBS, COMP, INST, BUILD, DIST, MAINT, REUSE, PORT, COST, DEAD, POC, CM, ML}.
+- Unicidade: IDs devem ser únicos e imutáveis; alterações incrementam -[VER] e são registradas no Histórico de Revisões.
+- Rastreabilidade: Cada artefato de teste pode referenciar o ID do requisito.
 
-💡 Tips:
-- Make each requirement testable and unambiguous, using standard metrics and avoiding vague terms (e.g., “user-friendly,” “fast”).
+💡 Dicas:
+- Torne cada requisito testável e não ambíguo, usando métricas padrão e evitando termos vagos (ex.: "amigável," "rápido").
 
-### 3.1 External Interfaces
-💬 _Specifies all external inputs and outputs, covering both required and provided interfaces._
+### 3.1 Interfaces Externas
+💬 _Especifica todas as entradas e saídas externas, cobrindo interfaces requeridas e fornecidas._
 
-➥ Provide interface definitions sufficient for implementation and test.
+➥ Forneça definições de interface suficientes para implementação e teste.
 
-💡 Tips:
-- Use interface control documents or schemas where appropriate and reference them here.
+💡 Dicas:
+- Use documentos de controle de interface ou esquemas quando apropriado e referencie-os aqui.
 
-#### 3.1.1 User Interfaces
-💬 _Describes how users interact with the system at a logical level._
+#### 3.1.1 Interfaces de Usuário
+💬 _Descreve como os usuários interagem com o sistema em nível lógico._
 
-➥ Define UI elements, flows, and standards to be followed (style guides, accessibility guidelines). Include layout constraints, common controls (e.g., help, search), keyboard shortcuts, error/empty-state behavior, and localization. Keep visual designs in a separate UI specification and reference them.
+➥ Defina elementos de IU, fluxos e padrões a serem seguidos (guias de estilo, diretrizes de acessibilidade). Inclua restrições de layout, controles comuns (ex.: ajuda, busca), atalhos de teclado, comportamento de erro/estado vazio e localização. Mantenha os designs visuais em uma especificação de IU separada e referencie-os.
 
-💡 Tips:
-- Reference accessibility standards (e.g., WCAG) and platform-specific guidelines.
-- Consider organizing into subcategories for clarity: Usability/Accessibility (inputs/outputs and dialogs to fit user abstractions, abilities, and expectations), and Convenience.
+💡 Dicas:
+- Referencie padrões de acessibilidade (ex.: WCAG) e diretrizes específicas de plataforma.
+- Considere organizar em subcategorias para clareza: Usabilidade/Acessibilidade (entradas/saídas e diálogos que se adequam às abstrações, habilidades e expectativas do usuário) e Conveniência.
 
-#### 3.1.2 Hardware Interfaces
-💬 _Details interactions with physical devices and platforms._
+#### 3.1.2 Interfaces de Hardware
+💬 _Detalha interações com dispositivos físicos e plataformas._
 
-➥ Specify (un)supported device types, data/control signals, electrical or mechanical characteristics if relevant, and communication protocols. Include timing, throughput, and reliability expectations.
+➥ Especifique tipos de dispositivos (não) suportados, sinais de dados/controle, características elétricas ou mecânicas se relevante e protocolos de comunicação. Inclua expectativas de temporização, vazão e confiabilidade.
 
-💡 Tips:
-- Reference applicable hardware specs and certification requirements.
+💡 Dicas:
+- Referencie especificações de hardware aplicáveis e requisitos de certificação.
 
-#### 3.1.3 Software Interfaces
-💬 _Defines integrations with other software components and services._
+#### 3.1.3 Interfaces de Software
+💬 _Define integrações com outros componentes de software e serviços._
 
-➥ List connected systems (name and version), required or provided services/APIs, data items/messages exchanged, communication styles/protocols, and limit/error/timeout semantics. Identify shared data and ownership.
+➥ Liste sistemas conectados (nome e versão), serviços/APIs requeridos ou fornecidos, itens de dados/mensagens trocadas, estilos/protocolos de comunicação e semânticas de limite/erro/timeout. Identifique dados compartilhados e propriedade.
 
-💡 Tips:
-- Capture versioning and backward compatibility policies.
-- Define authentication/authorization expectations for each integration.
+💡 Dicas:
+- Capture políticas de versionamento e compatibilidade retroativa.
+- Defina expectativas de autenticação/autorização para cada integração.
 
-### 3.2 Functional
-💬 _Specifies the externally observable behaviors and functions the software shall provide._
+### 3.2 Funcionais
+💬 _Especifica os comportamentos e funções externamente observáveis que o software deve fornecer._
 
-➥ Organize functional requirements by feature, use case, or service. For each, describe triggers/inputs, processing/logic (at a black-box level), outputs, and error conditions. For AI behaviors, define determinism bounds (e.g., temperature), refusal criteria, safety rules, and human review points.
+➥ Organize os requisitos funcionais por funcionalidade, caso de uso ou serviço. Para cada um, descreva gatilhos/entradas, processamento/lógica (em nível de caixa-preta), saídas e condições de erro. Para comportamentos de IA, defina limites de determinismo (ex.: temperatura), critérios de recusa, regras de segurança e pontos de revisão humana.
 
-💡 Tips:
-- Include edge cases and negative scenarios for completeness.
-- For AI features, include fallback behaviors and thresholds for abstention.
+💡 Dicas:
+- Inclua casos extremos e cenários negativos para completude.
+- Para funcionalidades de IA, inclua comportamentos de fallback e limiares para abstenção.
 
-### 3.3 Quality of Service
-💬 _Quality attributes that constrain or qualify functional behavior._
+### 3.3 Qualidade de Serviço
+💬 _Atributos de qualidade que restringem ou qualificam o comportamento funcional._
 
-➥ Use specific metrics, ranges, and conditions.
+➥ Use métricas, intervalos e condições específicas.
 
-💡 Tips:
-- When a quality applies only to a subset of functions, reference the related requirement IDs.
-- Provide rationale when targets cut across functions to aid trade-off decisions.
+💡 Dicas:
+- Quando uma qualidade se aplica apenas a um subconjunto de funções, referencie os IDs de requisito relacionados.
+- Forneça justificativa quando metas abrangem múltiplas funções para auxiliar decisões de trade-off.
 
-#### 3.3.1 Performance
-💬 _Response time, throughput, and resource usage expectations._
+#### 3.3.1 Desempenho
+💬 _Expectativas de tempo de resposta, vazão e uso de recursos._
 
-➥ Specify timing relationships, peak/steady-state loads, and performance targets under expected conditions. Include measurement methods, environments, and acceptance thresholds. Note any real-time constraints.
+➥ Especifique relações de temporização, cargas de pico/regime permanente e metas de desempenho sob condições esperadas. Inclua métodos de medição, ambientes e limiares de aceitação. Anote quaisquer restrições de tempo real.
 
-💡 Tips:
-- Include scalability targets and capacity planning assumptions.
-- Consider organizing into subcategories for clarity: Time (latency, throughput, etc.) and Space (memory, storage, bandwidth, etc.).
+💡 Dicas:
+- Inclua metas de escalabilidade e premissas de planejamento de capacidade.
+- Considere organizar em subcategorias para clareza: Tempo (latência, vazão, etc.) e Espaço (memória, armazenamento, largura de banda, etc.).
 
-#### 3.3.2 Security
-💬 _Defines the protection of data, identities, and operations._
+#### 3.3.2 Segurança
+💬 _Define a proteção de dados, identidades e operações._
 
-➥ Define authentication, authorization, data protection (in transit/at rest), auditing, and privacy requirements. Address abuse/misuse and external attacks (e.g., injection, data exfiltration, or service compromise), and include secure defaults and incident response requirements.
+➥ Defina requisitos de autenticação, autorização, proteção de dados (em trânsito/em repouso), auditoria e privacidade. Aborde abuso/mau uso e ataques externos (ex.: injeção, exfiltração de dados ou comprometimento de serviço) e inclua padrões seguros e requisitos de resposta a incidentes.
 
-💡 Tips:
-- Distinguish mandatory controls vs. recommended practices.
-- Consider organizing into subcategories for clarity: Safety (harmful external outcomes), Confidentiality (disclose data to unauthorized parties), Privacy (private data disclosed without consent), Integrity (data modified without authorization), and Availability (authorized data or resources made available when requested).
+💡 Dicas:
+- Distinga controles obrigatórios vs. práticas recomendadas.
+- Considere organizar em subcategorias para clareza: Segurança física (resultados externos prejudiciais), Confidencialidade (divulgar dados a partes não autorizadas), Privacidade (dados privados divulgados sem consentimento), Integridade (dados modificados sem autorização) e Disponibilidade (dados ou recursos autorizados disponibilizados quando solicitados).
 
-📝 Note:
-Place generic security controls here (3.3.2), and cross-reference from supported controls as necessary:
-- Use 3.1 External Interfaces for interface-level validation and secure protocols.
-- Use 3.4 Compliance for regulatory/contractual obligations and audit evidence.
-- Use 3.6 AI/ML for model-specific runtime protections and data governance.
+📝 Nota:
+Coloque controles de segurança genéricos aqui (3.3.2) e faça referência cruzada a partir dos controles suportados conforme necessário:
+- Use 3.1 Interfaces Externas para validação em nível de interface e protocolos seguros.
+- Use 3.4 Conformidade para obrigações regulatórias/contratuais e evidências de auditoria.
+- Use 3.6 IA/ML para proteções em tempo de execução específicas de modelo e governança de dados.
 
-#### 3.3.3 Reliability
-💬 _Ability to consistently perform as specified._
+#### 3.3.3 Confiabilidade
+💬 _Capacidade de executar consistentemente conforme especificado._
 
-➥ Specify reliability metrics and techniques (e.g., MTBF, error budgets, retry/backoff, idempotency, redundancy). Define conditions under which reliability is assessed and any failover behaviors. Define graceful degradation (e.g., fallback components, cached results, AI/ML deterministic heuristics), timeout/abstain policies, and rollback to previous versions.
+➥ Especifique métricas e técnicas de confiabilidade (ex.: MTBF, orçamentos de erro, retry/backoff, idempotência, redundância). Defina as condições sob as quais a confiabilidade é avaliada e quaisquer comportamentos de failover. Defina degradação graciosa (ex.: componentes de fallback, resultados em cache, heurísticas determinísticas de IA/ML), políticas de timeout/abstenção e rollback para versões anteriores.
 
-#### 3.3.4 Availability
-💬 _System uptime and readiness to deliver service._
+#### 3.3.4 Disponibilidade
+💬 _Tempo de atividade do sistema e prontidão para entregar serviço._
 
-➥ Define availability targets, maintenance windows, and mechanisms like checkpointing, recovery, and restart. Include geographical/zone redundancy if applicable.
+➥ Defina metas de disponibilidade, janelas de manutenção e mecanismos como checkpointing, recuperação e reinicialização. Inclua redundância geográfica/de zona se aplicável.
 
-💡 Tips:
-- Express availability in terms meaningful to users (e.g., downtime per month) and tie to SLAs/SLOs.
-- Capture scale-out/in behavior affecting availability (e.g., max failover time, quorum constraints).
+💡 Dicas:
+- Expresse a disponibilidade em termos significativos para os usuários (ex.: tempo de inatividade por mês) e vincule a SLAs/SLOs.
+- Capture comportamentos de scale-out/in que afetam a disponibilidade (ex.: tempo máximo de failover, restrições de quorum).
 
-#### 3.3.5 Observability
-💬 _Ability to understand system state and behavior in production through telemetry._
+#### 3.3.5 Observabilidade
+💬 _Capacidade de compreender o estado e o comportamento do sistema em produção por meio de telemetria._
 
-➥ Define requirements for logs, metrics, traces, and profiling: events/fields, cardinality limits, sampling, retention, and privacy/PII handling in telemetry. Specify standard labels (e.g., service, version, tenant), correlation/trace IDs propagation, and redaction policies. State SLO-aligned alert rules, dashboards, and ownership.
+➥ Defina requisitos para logs, métricas, traces e profiling: eventos/campos, limites de cardinalidade, amostragem, retenção e tratamento de privacidade/PII na telemetria. Especifique labels padrão (ex.: service, version, tenant), propagação de IDs de correlação/trace e políticas de ocultação. Declare regras de alerta alinhadas com SLOs, dashboards e responsáveis.
 
-💡 Tips:
-- Avoid maintenance-process details (keep runbooks and on-call policies in 3.5.4 Maintainability).
+💡 Dicas:
+- Evite detalhes de processos de manutenção (mantenha runbooks e políticas de plantão em 3.5.4 Manutenibilidade).
 
-### 3.4 Compliance
-💬 _Requirements derived to satisfy external standards, regulations, or contracts._
+### 3.4 Conformidade
+💬 _Requisitos derivados para satisfazer padrões externos, regulamentações ou contratos._
 
-➥ Specify mandated formats, naming conventions, accounting procedures, provider/user rights and agreements, licensing agreements, audit tracing, records retention, and reporting. For each compliance item, reference 2.3 Product Constraints if applicable, or cite the authoritative source directly.
+➥ Especifique formatos obrigatórios, convenções de nomenclatura, procedimentos contábeis, direitos e acordos de provedor/usuário, acordos de licenciamento, rastreamento de auditoria, retenção de registros e relatórios. Para cada item de conformidade, referencie 2.3 Restrições do Produto se aplicável, ou cite diretamente a fonte autoritativa.
 
-### 3.5 Design and Implementation
-💬 _Constraints or mandates affecting how the solution is designed, deployed, and maintained._
+### 3.5 Design e Implementação
+💬 _Restrições ou exigências que afetam como a solução é projetada, implantada e mantida._
 
-#### 3.5.1 Installation
-💬 _Ensures the software runs smoothly in its target environments._
+#### 3.5.1 Instalação
+💬 _Garante que o software funcione corretamente em seus ambientes-alvo._
 
-➥ Define (un)supported platforms/environments, prerequisites, installation methods, environment configuration (e.g., env vars, secrets), and rollback/uninstall procedures.
+➥ Defina plataformas/ambientes (não) suportados, pré-requisitos, métodos de instalação, configuração de ambiente (ex.: variáveis de ambiente, secrets) e procedimentos de rollback/desinstalação.
 
-💡 Tips:
-- Detail automation expectations (e.g., IaC, installer scripts, container images).
-- Keep scaling mechanics (topology, multi-region) in 3.5.3 Distribution; keep scaling targets in 3.3 QoS.
+💡 Dicas:
+- Detalhe expectativas de automação (ex.: IaC, scripts de instalação, imagens de container).
+- Mantenha mecânicas de escalabilidade (topologia, multirregião) em 3.5.3 Distribuição; mantenha metas de escalabilidade em 3.3 QoS.
 
-#### 3.5.2 Build and Delivery
-💬 _Defines the controls for building, packaging, and delivering software artifacts to ensure integrity, traceability, and reproducibility._
+#### 3.5.2 Build e Entrega
+💬 _Define os controles para construir, empacotar e entregar artefatos de software para garantir integridade, rastreabilidade e reprodutibilidade._
 
-➥ Define how source code is transformed into deployable artifacts and moved through environments. Describe expectations for build reproducibility, dependency management, licensing, configuration management, artifact verification, and release promotion.
+➥ Defina como o código-fonte é transformado em artefatos implantáveis e movido através dos ambientes. Descreva expectativas para reprodutibilidade de build, gestão de dependências, licenciamento, gestão de configuração, verificação de artefatos e promoção de releases.
 
-💡 Tips:
-- Cross-reference 3.5.1 Installation and 3.5.10 Change Management for environment setup, versioning, and release traceability.
-- Avoid operational topology details (those belong in 3.5.3 Distribution).
+💡 Dicas:
+- Faça referência cruzada com 3.5.1 Instalação e 3.5.10 Gestão de Mudanças para configuração de ambiente, versionamento e rastreabilidade de releases.
+- Evite detalhes de topologia operacional (estes pertencem a 3.5.3 Distribuição).
 
-#### 3.5.3 Distribution
-💬 _Addresses geographically or organizationally distributed deployments, data, and devices._
+#### 3.5.3 Distribuição
+💬 _Aborda implantações, dados e dispositivos distribuídos geográfica ou organizacionalmente._
 
-➥ Specify deployment topologies, component and data distribution/replication approaches and scale-out runbooks, and constraints imposed by organizational or network structure.
+➥ Especifique topologias de implantação, abordagens de distribuição/replicação de componentes e dados e runbooks de scale-out, e restrições impostas pela estrutura organizacional ou de rede.
 
-#### 3.5.4 Maintainability
-💬 _Attributes that make the software easier to modify, fix, and evolve._
+#### 3.5.4 Manutenibilidade
+💬 _Atributos que tornam o software mais fácil de modificar, corrigir e evoluir._
 
-➥ Define expectations for modularity, code complexity, interfaces, coding standards, developer oriented observability, documentation, software delivery performance, and technical debt management.
+➥ Defina expectativas para modularidade, complexidade de código, interfaces, padrões de codificação, observabilidade orientada ao desenvolvedor, documentação, desempenho de entrega de software e gestão de dívida técnica.
 
-#### 3.5.5 Reusability
-💬 _Encourages leveraging components across products or contexts when appropriate._
+#### 3.5.5 Reusabilidade
+💬 _Incentiva o aproveitamento de componentes entre produtos ou contextos quando apropriado._
 
-➥ Identify components intended for reuse and any constraints on their dependencies or technology choices. Specify modularization, API stability, packaging, and documentation to enable reuse.
+➥ Identifique componentes destinados à reutilização e quaisquer restrições sobre suas dependências ou escolhas tecnológicas. Especifique modularização, estabilidade de API, empacotamento e documentação para viabilizar a reutilização.
 
-#### 3.5.6 Portability
-💬 _Ability to run on multiple platforms or environments with minimal changes._
+#### 3.5.6 Portabilidade
+💬 _Capacidade de executar em múltiplas plataformas ou ambientes com alterações mínimas._
 
-➥ Specify (un)supported operating systems, hardware architectures, cloud providers, or container runtimes. Define abstraction layers, configuration policies, and externalization of environment-specific settings.
+➥ Especifique sistemas operacionais, arquiteturas de hardware, provedores de nuvem ou runtimes de container (não) suportados. Defina camadas de abstração, políticas de configuração e externalização de configurações específicas de ambiente.
 
-#### 3.5.7 Cost
-💬 _Financial considerations or cost targets._
+#### 3.5.7 Custo
+💬 _Considerações financeiras ou metas de custo._
 
-➥ State budgetary limits, cost-per-transaction targets, licensing constraints, or cloud spend envelopes that influence design decisions.
+➥ Declare limites orçamentários, metas de custo por transação, restrições de licenciamento ou envelopes de gastos com nuvem que influenciam as decisões de design.
 
-💡 Tips:
-- Keep costs high-level unless contractually defined.
-- Link to a cost model or TCO assumptions where available.
-- Note variable vs. fixed cost expectations impacting scaling strategies.
+💡 Dicas:
+- Mantenha os custos em alto nível, a menos que contratualmente definidos.
+- Vincule a um modelo de custo ou premissas de TCO quando disponível.
+- Anote expectativas de custos variáveis vs. fixos que impactam as estratégias de escalabilidade.
 
-#### 3.5.8 Deadline
-💬 _Schedule expectations that affect scope and prioritization._
+#### 3.5.8 Prazo
+💬 _Expectativas de cronograma que afetam o escopo e a priorização._
 
-➥ Specify key milestones, delivery dates, or phases/increments. Indicate dependencies between milestones and required readiness criteria.
+➥ Especifique marcos-chave, datas de entrega ou fases/incrementos. Indique dependências entre marcos e critérios de prontidão necessários.
 
-💡 Tips:
-- Use deadlines to guide apportioning of requirements (Section 2.6).
+💡 Dicas:
+- Use prazos para orientar a alocação de requisitos (Seção 2.6).
 
-#### 3.5.9 Proof of Concept
-💬 _Validates feasibility and de-risks critical assumptions before full-scale delivery._
+#### 3.5.9 Prova de Conceito
+💬 _Valida a viabilidade e reduz riscos de premissas críticas antes da entrega em escala completa._
 
-➥ Define the objectives, scope, success criteria, and timebox for any POCs. Describe what will be validated (technical, usability, performance) and how results will influence requirements or design.
+➥ Defina os objetivos, escopo, critérios de sucesso e timebox para quaisquer POCs. Descreva o que será validado (técnico, usabilidade, desempenho) e como os resultados influenciarão os requisitos ou o design.
 
-💡 Tips:
-- Keep POCs narrowly focused and measurable. Focus on validation goals, not implementation details.
+💡 Dicas:
+- Mantenha as POCs com foco estreito e mensuráveis. Foque nos objetivos de validação, não nos detalhes de implementação.
 
-#### 3.5.10 Change Management
-💬 _Controls how changes are introduced and communicated._
+#### 3.5.10 Gestão de Mudanças
+💬 _Controla como as mudanças são introduzidas e comunicadas._
 
-➥ Define change categories (breaking, additive, bugfix), approval workflow, and required artifacts (changelogs, evaluation summaries, migration guides, release notes). Specify backward/forward compatibility guarantees, client communication plans, deprecation timelines, and rollout/rollback procedures.
+➥ Defina categorias de mudança (breaking, aditiva, bugfix), fluxo de aprovação e artefatos necessários (changelogs, resumos de avaliação, guias de migração, notas de release). Especifique garantias de compatibilidade retroativa/progressiva, planos de comunicação com clientes, prazos de depreciação e procedimentos de rollout/rollback.
 
-### 3.6 AI/ML
-💬 _This section defines requirements unique to systems incorporating machine learning or data-driven components at their core. These requirements complement functional, quality, and design aspects in preceding sections but address ML-specific lifecycle, data, and ethical considerations._
+### 3.6 IA/ML
+💬 _Esta seção define requisitos exclusivos de sistemas que incorporam aprendizado de máquina ou componentes orientados a dados em seu núcleo. Esses requisitos complementam os aspectos funcionais, de qualidade e de design nas seções anteriores, mas abordam considerações específicas do ciclo de vida de ML, dados e ética._
 
-#### 3.6.1 Model Specification
-💬 _Defines what each model is intended to do and the measurable criteria for acceptable performance._
+#### 3.6.1 Especificação do Modelo
+💬 _Define o que cada modelo deve fazer e os critérios mensuráveis para desempenho aceitável._
 
-➥ Describe model(s) purpose, scope, expected behavior, key inputs and outputs, and measurable performance objectives. Note any validation datasets, benchmarks, or versioning practices used to ensure reproducibility.
+➥ Descreva o(s) propósito(s) do modelo, escopo, comportamento esperado, principais entradas e saídas e objetivos de desempenho mensuráveis. Anote quaisquer conjuntos de dados de validação, benchmarks ou práticas de versionamento usadas para garantir a reprodutibilidade.
 
-💡 Tips:
-- Distinguish baseline targets from aspirational improvements and define acceptable tolerance for drift.
+💡 Dicas:
+- Distinga metas de linha de base de melhorias aspiracionais e defina a tolerância aceitável para drift.
 
-#### 3.6.2 Data Management
-💬 _Ensures integrity, traceability, and ethical lifecycle of data used in model training, validation, and operation._
+#### 3.6.2 Gestão de Dados
+💬 _Garante a integridade, rastreabilidade e ciclo de vida ético dos dados usados no treinamento, validação e operação do modelo._
 
-➥ Specify dataset origin, ownership, consent conditions; labeling processes and quality controls; data lineage, versioning, and reproducibility (training → validation → inference); storage, access controls, and anonymization/pseudonymization standards; handling of missing, synthetic, or augmented data.
+➥ Especifique origem do conjunto de dados, propriedade, condições de consentimento; processos de rotulagem e controles de qualidade; linhagem de dados, versionamento e reprodutibilidade (treinamento → validação → inferência); armazenamento, controles de acesso e padrões de anonimização/pseudonimização; tratamento de dados ausentes, sintéticos ou aumentados.
 
 #### 3.6.3 Guardrails
-💬 _Ensure that the AI system operates safely, predictably, and within approved boundaries._
+💬 _Garantem que o sistema de IA opere de forma segura, previsível e dentro de limites aprovados._
 
-➥ Specify how the system validates inputs, filters or constrains outputs, and limits available actions to prevent harm, misuse, or unintended consequences. Include mechanisms to detect and respond to malicious inputs or unsafe operational conditions.
+➥ Especifique como o sistema valida entradas, filtra ou restringe saídas e limita as ações disponíveis para prevenir danos, mau uso ou consequências não intencionais. Inclua mecanismos para detectar e responder a entradas maliciosas ou condições operacionais inseguras.
 
-💡 Tips:
-- Treat “guardrails” across input, output, and action layers.
-- Define escalation, logging, and rollback procedures when safety constraints are triggered.
-- Cross-reference 3.3.2 Security for system-level protections and 3.6.4 Ethics for normative expectations.
+💡 Dicas:
+- Trate "guardrails" nas camadas de entrada, saída e ação.
+- Defina procedimentos de escalonamento, logging e rollback quando restrições de segurança forem acionadas.
+- Faça referência cruzada com 3.3.2 Segurança para proteções em nível de sistema e 3.6.4 Ética para expectativas normativas.
 
-#### 3.6.4 Ethics
-💬 _Addresses fairness, transparency, and accountability in model behavior and outcomes._
+#### 3.6.4 Ética
+💬 _Aborda equidade, transparência e responsabilidade no comportamento e nos resultados do modelo._
 
-➥ Define how ethical considerations will be identified, measured, and managed throughout development and operation. Include fairness objectives, explainability expectations, and documentation or review requirements.
+➥ Defina como as considerações éticas serão identificadas, medidas e gerenciadas ao longo do desenvolvimento e operação. Inclua objetivos de equidade, expectativas de explicabilidade e requisitos de documentação ou revisão.
 
-💡 Tips:
-- Use fairness metrics appropriate to context (e.g., demographic parity, equal opportunity).
-- Consider organizing into subcategories for clarity: Fairness (societal bias in outcomes), Interpretability (can inspect the model and understand outputs), and Explainability (can explain an output for a given input).
-- Coordinate with 3.6.3 Guardrails for enforcement mechanisms and 3.6.5 Human-in-the-Loop for human oversight.
+💡 Dicas:
+- Use métricas de equidade apropriadas ao contexto (ex.: paridade demográfica, igualdade de oportunidade).
+- Considere organizar em subcategorias para clareza: Equidade (viés social nos resultados), Interpretabilidade (pode inspecionar o modelo e entender as saídas) e Explicabilidade (pode explicar uma saída para uma dada entrada).
+- Coordene com 3.6.3 Guardrails para mecanismos de aplicação e 3.6.5 Human-in-the-Loop para supervisão humana.
 
 #### 3.6.5 Human-in-the-Loop
-💬 _Specifies the role of human oversight in decisions influenced or made by machine learning models._
+💬 _Especifica o papel da supervisão humana nas decisões influenciadas ou tomadas por modelos de aprendizado de máquina._
 
-➥ Describe where and how human review, approval, or intervention is required. Clarify review latency or throughput expectations, escalation paths, feedback mechanisms, traceability, and auditability of human actions.
+➥ Descreva onde e como a revisão, aprovação ou intervenção humana é necessária. Esclareça expectativas de latência ou vazão de revisão, caminhos de escalonamento, mecanismos de feedback, rastreabilidade e auditabilidade das ações humanas.
 
-💡 Tips:
-- Link to applicable roles defined in 2.4 User Characteristics.
+💡 Dicas:
+- Vincule aos papéis aplicáveis definidos em 2.4 Características dos Usuários.
 
-#### 3.6.6 Model Lifecycle and Operations
-💬 _Defines requirements for deploying, monitoring, retraining, and retiring models in production._
+#### 3.6.6 Ciclo de Vida e Operações do Modelo
+💬 _Define requisitos para implantar, monitorar, retreinar e descontinuar modelos em produção._
 
-➥ Outline how models transition from development to production, how their performance and data quality are monitored, and how retraining or rollback is triggered and managed. Include expectations for versioning and archival.
+➥ Descreva como os modelos transitam do desenvolvimento para a produção, como seu desempenho e qualidade de dados são monitorados e como o retreinamento ou rollback é acionado e gerenciado. Inclua expectativas para versionamento e arquivamento.
 
-## 4. Verification
-💬 _Describes how each requirement will be verified to provide objective evidence of compliance._
+## 4. Verificação
+💬 _Descreve como cada requisito será verificado para fornecer evidência objetiva de conformidade._
 
-➥ Outline verification methods (test, canary metrics, analysis, inspection, demonstration) and test evidence preferably in a matrix paralleling Section 3. Consider adding environment details, tools, and test data requirements.
+➥ Descreva os métodos de verificação (teste, métricas de canary, análise, inspeção, demonstração) e evidências de teste preferencialmente em uma matriz paralela à Seção 3. Considere adicionar detalhes de ambiente, ferramentas e requisitos de dados de teste.
 
-| Requirement ID | Verification Method | Test/Artifact Link | Status | Evidence           |
-|----------------|---------------------|--------------------|--------|--------------------|
-| REQ-FUNC-001   | test                | tests/UC01.md      | Passed | reports/tuc01.html |
-| REQ-SEC-003    | analysis            | threat-model.md    | WIP    |                    |
+| ID do Requisito | Método de Verificação | Link do Teste/Artefato | Status | Evidência            |
+|-----------------|-----------------------|------------------------|--------|----------------------|
+| REQ-FUNC-001    | teste                 | tests/UC01.md          | Passed | reports/tuc01.html   |
+| REQ-SEC-003     | análise               | threat-model.md        | WIP    |                      |
 
-💡 Tips:
-- Include both positive and negative tests and include non-functional verification (performance, security, reliability).
-- Verification artifacts may be versioned and linked to CI/CD.
-- For AI, reference Model Cards and track eval datasets’ versions and ensure reproducibility of results.
+💡 Dicas:
+- Inclua testes positivos e negativos e inclua verificação não funcional (desempenho, segurança, confiabilidade).
+- Os artefatos de verificação podem ser versionados e vinculados ao CI/CD.
+- Para IA, referencie Model Cards e acompanhe as versões dos conjuntos de dados de avaliação e garanta a reprodutibilidade dos resultados.
 
-## 5. Appendixes
-💬 _Optional supporting material that aids understanding without being normative._
+## 5. Apêndices
+💬 _Material de apoio opcional que auxilia a compreensão sem ser normativo._
 
-➥ Include glossaries, data dictionaries, models/diagrams, sample datasets, or change-impact analyses that support the main sections. Reference rather than duplicate content when possible.
+➥ Inclua glossários, dicionários de dados, modelos/diagramas, conjuntos de dados de exemplo ou análises de impacto de mudanças que apoiem as seções principais. Referencie em vez de duplicar conteúdo quando possível.
 
-💡 Tips:
-- Keep appendixes organized and referenced from the main text.
+💡 Dicas:
+- Mantenha os apêndices organizados e referenciados a partir do texto principal.

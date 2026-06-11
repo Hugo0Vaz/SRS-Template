@@ -3,19 +3,19 @@ status: "{draft | proposed | deferred | planned | in-progress | blocked | passed
 date:
 ---
 
-# <!-- short title, representative of the requirement -->
+# <!-- título curto, representativo do requisito -->
 
-## Statement
-The system shall...
+## Declaração
+O sistema deve...
 
-## Rationale
-<!-- why this requirement exists -->
+## Justificativa
+<!-- por que este requisito existe -->
 
-## Acceptance Criteria
-<!-- criteria that constitute success for the requirement -->
+## Critérios de Aceitação
+<!-- critérios que constituem sucesso para o requisito -->
 
-## Verification Method
-Test | Analysis | Inspection | Demonstration | Other
+## Método de Verificação
+Teste | Análise | Inspeção | Demonstração | Outro
 
-## More Information
-<!-- additional context, reference related artifacts -->
+## Mais Informações
+<!-- contexto adicional, referência a artefatos relacionados -->
